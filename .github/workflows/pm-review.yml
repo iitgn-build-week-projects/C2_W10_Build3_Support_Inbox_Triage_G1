@@ -1,0 +1,49 @@
+# Strict PM review: every morning at 08:00 IST, and whenever you press "Run workflow".
+#
+# Setup, once per team repository (Settings > Secrets and variables > Actions):
+#   Secret   PM_API_KEY   your free Gemini API key from Google AI Studio, or an OpenRouter key.
+#                         Without it the automatic gate checks still post; only the PM's written verdict is skipped.
+#   Variable PM_BASE_URL  leave unset for Gemini. For OpenRouter use https://openrouter.ai/api/v1
+#   Variable PM_MODEL     leave unset for the default free Gemini model named in tools/pm_review.py.
+#                         Model names change: if the PM reports an HTTP 404, set a current free model here
+#                         (Gemini: see the pricing page on ai.google.dev; OpenRouter: openrouter/free).
+#
+# Notes: GitHub runs schedules in UTC, from the default branch only, and a scheduled run can start late
+# when GitHub is busy. Use "Run workflow" on the Actions tab whenever you want a review now.
+
+name: PM review
+
+on:
+  schedule:
+    - cron: "30 2 * * *"   # 02:30 UTC = 08:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+
+concurrency:
+  group: pm-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0   # full history and tags: the PM reads git log and the v1-freeze tag
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Run the strict PM review
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PM_API_KEY: ${{ secrets.PM_API_KEY }}
+          PM_BASE_URL: ${{ vars.PM_BASE_URL }}
+          PM_MODEL: ${{ vars.PM_MODEL }}
+        run: python tools/pm_review.py
