@@ -1,0 +1,361 @@
+text,label
+can you please provide me with assistance in moving money from one account to another,transfer
+i would like help moving money between accounts,transfer
+can you assist me in moving money from one account to another,transfer
+i would like help moving money from one account to another,transfer
+i would like assistance moving money from one account to another,transfer
+can i move some money around,transfer
+can i make a transfer between my accounts,transfer
+i need to make a transfer of my money,transfer
+can i move some money between my two accounts,transfer
+i would like to distribute some money between my accounts,transfer
+i would like to transfer $100 from my checking to saving account,transfer
+help me transfer $100 from my checking to saving account,transfer
+transfer $100 from my checking to saving account,transfer
+can you please help me move $100 from my checking to saving account,transfer
+please move $100 from my checking to saving account,transfer
+"transfer seventeen dollars from rbs to woodforest account, please",transfer
+"send twelve dollars between cabelas and bank of london accounts, please",transfer
+"transfer ninety dollars between glacier checking and farmers accounts, please",transfer
+transfer seventy dollars between national and citizens accounts,transfer
+transfer four and sixty seven dollars from bank of oklahoma checking to security bank account,transfer
+how much money can i transfer today,transfer
+add funds to the retirement account from the pnc account only,transfer
+would you move 100 dollars from the checking and put it into savings,transfer
+repeat what the weather will be like,transfer
+i would like to put 100 dollars from the checking into the savings account now,transfer
+please transfer $5000 to money market from checking account,transfer
+i need $360 transfered from savings to checking account,transfer
+make an immediate transfer of ten thousand from money market to checking,transfer
+i'd like to transfer $400 from household to savings account,transfer
+transer $800 from my checking to savings account,transfer
+how long does it take for a credit card to be reissued and mailed to me,replacement_card_duration
+can credit card companies expedite delivery of reissued credit cards,replacement_card_duration
+can you call the help desk line for my credit card company,replacement_card_duration
+how can i request a new credit card,replacement_card_duration
+what's the phone number for my credit card company,replacement_card_duration
+i recently lost my credit card and need to know how long it takes to get a new one mailed to me,replacement_card_duration
+i need to know the time it takes to get a new credit card sent to someone who lost theirs,replacement_card_duration
+i lost my credit card recently  how long does take to get a new one in the mail,replacement_card_duration
+what is amount of time it takes to get a new credit card i lost mine recently,replacement_card_duration
+what is the time frame for sending a customer who lost their credit card a new one,replacement_card_duration
+will i get getting my new card anytime soon,replacement_card_duration
+what is the shipping status of my replacement card,replacement_card_duration
+how long until i get my replacement card,replacement_card_duration
+when is my new card expected to arrive,replacement_card_duration
+is my replacement card due to arrive in the mail today,replacement_card_duration
+how long before my new card is mailed to me,replacement_card_duration
+what is the shipping time for my card,replacement_card_duration
+how much time before my new card is mailed to me,replacement_card_duration
+how long does it take to get a new credit card,replacement_card_duration
+time to order and receive a new credit card,replacement_card_duration
+when will i received a replacement card,replacement_card_duration
+time to replace my credit card,replacement_card_duration
+how long before the replacement card is mailed to me,replacement_card_duration
+how much longer before the card is mailed to me,replacement_card_duration
+how long will it takes to get a new credit card,replacement_card_duration
+what is the shipping wait for my card,replacement_card_duration
+when will the replaecment card arrive,replacement_card_duration
+let me know the wait on a replacement credit card,replacement_card_duration
+let me know when the replacement card will arrive,replacement_card_duration
+how soon can i expect a replacement card for my lost card to arrive,replacement_card_duration
+can you freeze my bank account,freeze_account
+i want to freeze my bank account,freeze_account
+i want my account locked out,freeze_account
+stop all access to my account,freeze_account
+i need my account frozen!,freeze_account
+i need to lock my account right now!,freeze_account
+please force my account to freeze,freeze_account
+please stop my account,freeze_account
+please allow my account to freeze,freeze_account
+please put my account on hold,freeze_account
+freeze my account at the bank immediately,freeze_account
+would you be able to freeze my bank account,freeze_account
+my account at the bank needs to be frozen,freeze_account
+please block my discover account immediately,freeze_account
+please put a block on my citi account immediately,freeze_account
+block my american saving bank for now,freeze_account
+block my bank of america immdediately,freeze_account
+put a block on bank of amerian immediately,freeze_account
+my account needs to be frozen,freeze_account
+freeze my account for me,freeze_account
+put a freeze on my account,freeze_account
+could you please put a stop on my bank account,freeze_account
+i need to put a stop on my bank account,freeze_account
+are you able to put a stop on my bank account,freeze_account
+please put a stop on my bank account,freeze_account
+i am hoping you can put a stop on my bank account,freeze_account
+please put a freeze on my banking account,freeze_account
+i need my bank account frozen,freeze_account
+how do i freeze my bank account,freeze_account
+would you freeze my bank account,freeze_account
+i would like to get a new credt card,new_card
+i would love to get a new credit card,new_card
+do you have any information on how to open a new credit card,new_card
+tell me how to apply for a new credit card,new_card
+tell me how to apply for a credit card,new_card
+i want to know how to go about getting a new credit card,new_card
+please tell me how to get a new credit card,new_card
+am i eligible for a new credit card,new_card
+i need to get a new credit card application,new_card
+what's the best way to get a mastercard,new_card
+is this where i apply for a new credit card,new_card
+how do i apply do get myself a visa,new_card
+can you complete an application for a new credit card for me,new_card
+i need to get a mastercard somehow,new_card
+how can i get a visa card,new_card
+can i apply here for a new card,new_card
+does bank of america give credit cards to people like me,new_card
+what do i do to get a visa card,new_card
+is it possible for me to get a better credit card,new_card
+how do i submit an application for a discover card,new_card
+how do i apply for american express,new_card
+find out if there's a new credit card that suits me,new_card
+how do i apply for a new credit card,new_card
+what's it take to get a mastercard,new_card
+can i apply for a visa card,new_card
+how do i apply for a visa card,new_card
+i wish to apply for a visa card,new_card
+help me apply for a visa card,new_card
+is there a list of good credit cards i can choose from to apply for,new_card
+how can i find a new credit card to apply to,new_card
+i need to tell you about my lost card,report_lost_card
+"i lost my card, what do i do next",report_lost_card
+"i have lost my card, what am i supposed to do",report_lost_card
+where do i report that my card was lost,report_lost_card
+who do i speak with about my card that was lost,report_lost_card
+please help me report my lost card,report_lost_card
+set up a report for a lost card,report_lost_card
+can you report a lost card for me,report_lost_card
+i lost my card and need to report it,report_lost_card
+what is the process for reporting my card as lost,report_lost_card
+someone used my chase card without my authorization,report_lost_card
+can you tell me how to report a card lost,report_lost_card
+please tell me how to go about reporting a lost card,report_lost_card
+search steps for how to report a card lost,report_lost_card
+i need to to know how to report a lost card,report_lost_card
+my bank of america visa platinum was swiped from my belongings,report_lost_card
+who do i call to report my card as lost,report_lost_card
+what should i do if i need to report my card lost,report_lost_card
+my capital one visa was taken without permission,report_lost_card
+i need to report that someone ran off with my td bank card earlier,report_lost_card
+what steps do i need to take to report a card lost,report_lost_card
+i would like to report my american express card stolen,report_lost_card
+how do i report that i lost my card,report_lost_card
+how do i report that i actually lost my card,report_lost_card
+how do i report that i lost the card,report_lost_card
+how do i report my very lost card,report_lost_card
+how do i report the card as lost,report_lost_card
+"lost report card, need new one",report_lost_card
+my report card was stolen,report_lost_card
+my report card was lost help!,report_lost_card
+tell me how to go about reporting a damaged card,damaged_card
+my card is damaged,damaged_card
+i want to report a damaged card,damaged_card
+where should i report a damaged card,damaged_card
+can you find out how to report a damaged card,damaged_card
+my card has become too frayed and torn to use,damaged_card
+what do i do about a card that's too messed up to be properly scanned,damaged_card
+my card became damaged when i dropped it in the parking lot and it got ran over,damaged_card
+i have a damaged card that needs replaced because my son dropped it in a blender,damaged_card
+i sat on my credit card and broke it in half and need it replaced,damaged_card
+my credit card got torn and i need a new one,damaged_card
+what do i do with a damaged credit card,damaged_card
+how do i replace a damaged card,damaged_card
+i have a card that needs replaced because my wine dumped wine on it,damaged_card
+i spilled wine on my credit card and now its all mushy and needs to be replaced,damaged_card
+my dog swallowed my credit card and i need a new one,damaged_card
+i want to report a damaged card that my cat shredded with its claws,damaged_card
+i need to replace a card that my daughter spilled juice on,damaged_card
+i'm unable to use my card because it's been ruined,damaged_card
+i can't use my card because it’s damaged badly,damaged_card
+i cannot use my card cuz it's damaged,damaged_card
+i can't use my card because it’s messed up,damaged_card
+i can't use my card because it’s broken,damaged_card
+i can't use my card because i damaged it,damaged_card
+who should i talk to about the fact that i inadvertently split my card almost in half,damaged_card
+i accidentally deactivated the magnetic stripe on my visa debit card and i need to report it,damaged_card
+can i talk to someone to let them know my card was damaged from being melted on a radiator,damaged_card
+i would like to report a damaged card that was burnt,damaged_card
+i would like to report my card damaged since i accidentally spilled gorilla glue all over it and the numbers are now obscured,damaged_card
+my visa has been damaged,damaged_card
+i'm struggling to remind myself the pin number to my card,pin_change
+i'm having trouble remembering the pin number to my card,pin_change
+the pin number to my card has been forgotten,pin_change
+i don't remember the pin number to my card,pin_change
+i do not recall the pin number to my card,pin_change
+i would like to change the name on my checking account,pin_change
+i would like to change the name on my credit card account,pin_change
+i would like to change the name on my first hawaiian bank account,pin_change
+i would like to change the name on my first bankcard account,pin_change
+i would like to change the name on my capital one account,pin_change
+change the pin on my savings account to 1234,pin_change
+i want to change my savings account pin to 1234,pin_change
+make 1234 a new pin for my savings account,pin_change
+make 1234 the pin on my savings account,pin_change
+can you make 1234 the pin for my savings account,pin_change
+make my pin 1234 for my checking account,pin_change
+go my to checking account and switch my pin to 1234,pin_change
+access my checking account and update my pin to 1234,pin_change
+correct my account pin to 1234 on my checking account,pin_change
+modify my account pin to 1234 on my checking account,pin_change
+tell me the pin number for my checking account,pin_change
+please give me the pin number for my checking account,pin_change
+i need the pin number for my checking account,pin_change
+does my checking account have a pin number,pin_change
+what's the pin number for my checking account,pin_change
+change the code of my savings account to be 1234,pin_change
+alter the pin on my savings account to be 1234,pin_change
+what exactly is my pin,pin_change
+how do i change the account pin number for me,pin_change
+please tell me how do i change the account pin number,pin_change
+why is my bank account locked,account_blocked
+how do i unlock my bank account,account_blocked
+can you unlock my bank account,account_blocked
+how did my bank account get frozen,account_blocked
+can you help me unlock my bank account,account_blocked
+call my bank and ask them why my account is frozen,account_blocked
+check with my bank to see why my account is frozen,account_blocked
+do you know why my bank account is frozen,account_blocked
+why did my bank place a hold on my bank account,account_blocked
+are there any problems with my bank account,account_blocked
+did someone who is unauthorized try to get into my bank account,account_blocked
+how can i unfreeze my bank account,account_blocked
+why is there a stop on my deposit account,account_blocked
+why can't i use my money market account,account_blocked
+why is there a delay on my checking account,account_blocked
+why is my checking account not working,account_blocked
+what could cause a hold on my savings account,account_blocked
+what caused a hold on my us bank account,account_blocked
+can you check and see why us bank put a hold on my account,account_blocked
+why does us bank have a hold on my account,account_blocked
+reasons that us bank would place a hold on my account,account_blocked
+check to see why us bank placed a hold on my account,account_blocked
+"is there a problem with my account, it appears to be blocked",account_blocked
+"what is up with my account, why is it blocked",account_blocked
+there seems to be an issue with my account,account_blocked
+can you help me unblock my account,account_blocked
+"can you check what the problem with my account is, it seems to b e blocked",account_blocked
+is there a reason you put a hold on my chase account,account_blocked
+why can't i access my chase account,account_blocked
+how come my chase account has a hold on it,account_blocked
+will i be charged transaction fees if i use my american card internationally,international_fees
+will i incur transaction fees if i use my american card internationally,international_fees
+do i have transaction fees if i use my american card internationally,international_fees
+could you find out if my bank charges transaction fees on my american card if use internationally,international_fees
+will the bank charge transaction fees if i use my american card internationally,international_fees
+do i get charged extra for using my card in portland,international_fees
+will i get charged for using my credit card in portland,international_fees
+if i'm in portland can i still use my card without getting charged extra,international_fees
+is there a fee for using my card in portland,international_fees
+does using my card in portland charge me extra,international_fees
+what are the transaction fees associated with my discover card if i am in rome,international_fees
+how many transaction fees are there when i use my discover card in rome,international_fees
+are there transaction fees for discover cards used in rome,international_fees
+will using a discover card in rome cause transaction fees,international_fees
+do i have transaction fees when i use my discover card in rome,international_fees
+are there transaction fees using my discover if i'm in cuba,international_fees
+when i go to cuba will there be a transaction fee for using my discover card,international_fees
+is there a fee to use my card in france,international_fees
+will i be charged a transaction fee on my discover card in cuba,international_fees
+is there a charge to use my card in france,international_fees
+if i use my discover card in cuba are there transaction fees,international_fees
+are there transaction fees in cuba for using my discover card,international_fees
+so i get charged if i use my card in france,international_fees
+is there an international charge for using my card in france,international_fees
+is there a fee if i use my card in france,international_fees
+is there a charge to use my card in croatia,international_fees
+"in x, will i be charged to use my card",international_fees
+"in x, what is the charge if i use my card",international_fees
+"if i use my card in x, will there be a charge",international_fees
+will it cost me anything to use my card in turin,international_fees
+i want to report fraudulent activity on my navy federal card,report_fraud
+i would like to report fraudulent activity on my chase card,report_fraud
+i need to report fraudulent activity on my usaa card,report_fraud
+i have to report fraudulent activity on my bank of the west card,report_fraud
+i have to report fraudulent activity the bank of america card,report_fraud
+i seem to have a purchase that i didn't make from olive garden on my account,report_fraud
+my online bill has some items that i didn't purchase from penneys,report_fraud
+my account shows a transaction that i didn't make from foot locker,report_fraud
+my bill shows a purchase from payless shoes but i didn't buy anything,report_fraud
+i have some charges on my account from old navy that aren't mine,report_fraud
+this charge is bs,report_fraud
+i have a bogus transaction from amazon on my account,report_fraud
+i have a fraudulent buy from dave's video on my account,report_fraud
+i have a crap transaction from guitar center on my account,report_fraud
+i think this transaction is bogus,report_fraud
+i don't remember buying this,report_fraud
+i have a bs transaction from ebay on my account,report_fraud
+i've got a fraudulent purchase from kayak on my account,report_fraud
+do i have a fraudulent transaction on my account,report_fraud
+i'm pretty sure i have a fraudulent transaction on my account,report_fraud
+there's a false charge on my account from mcdonald's,report_fraud
+i think there's a fraudulent charge from mcdonald's on my account,report_fraud
+i think someone jacked my bank account,report_fraud
+i saw suspicious activity on my bank account,report_fraud
+someone else used my account to buy stuff from mcdonald's,report_fraud
+there's a messed up transaction on my account from mcdonald's,report_fraud
+i saw a fraudulent transaction,report_fraud
+i have a false charge on my account from mcdonald's,report_fraud
+who do i contact to report fraud on my visa,report_fraud
+there has been unauthorized use of my visa,report_fraud
+"i want to bring my card on the texas trip in june, will it be expired by then",expiration_date
+"what's the month, year, and day that my card expires",expiration_date
+"does my card ending in 1234, or any of my cards, expire soon",expiration_date
+"does my card have an expiration date and if so, what is it",expiration_date
+"when does my card expire, the one ending in 1234",expiration_date
+give me my credit card expiration date,expiration_date
+what is the expiration month and year on my credit car,expiration_date
+when is the date of expiration for my first bank card,expiration_date
+what is the expiration month of my card,expiration_date
+what is the expiration date of my credit card,expiration_date
+let me know when my credit card expire,expiration_date
+when will my citi card expire,expiration_date
+when is my credit card expire,expiration_date
+when is the expiration month for my card,expiration_date
+when is the expiration date of my credit card,expiration_date
+what is the expiration date on my chase card,expiration_date
+when is the expiration date for me discover,expiration_date
+when it my citi card expired,expiration_date
+when is my card expired,expiration_date
+tell me the expiration date on my credit card,expiration_date
+what month is my card expired in,expiration_date
+how soon does my credit card expire,expiration_date
+when will my new credit card arrive,expiration_date
+what month does my credit card expire,expiration_date
+what is the date when my visa card will expire,expiration_date
+can you tell me what the date of expiry for my visa card is,expiration_date
+tell me the expiration date for my visa card,expiration_date
+show me the expiration date for my visa card,expiration_date
+where should i look for my credit card expiration day,expiration_date
+when will my credit card no longer be good,expiration_date
+my card got declined; why,card_declined
+can you help me understand why my card got declined,card_declined
+why was my card not accepted,card_declined
+can you tell me why my card got declined,card_declined
+i was at publix trying to buy some food but my card wouldnt work,card_declined
+who do i need to contact to find out why my card got declined,card_declined
+i need to know why my card got declined,card_declined
+"how do i fix my card, it was declined",card_declined
+why did my card get declined at public when i was trying to buy food,card_declined
+i was trying to buy food at publix but my card got declined,card_declined
+i was trying to use my card to get food at publix but it got declined,card_declined
+how can i fix my card being declined,card_declined
+"i was trying to get food at publix, why was my card declined",card_declined
+do you know why my card got declined,card_declined
+why my card stop working,card_declined
+my card declined,card_declined
+i was in australia trying to buy chips and my cards got declined,card_declined
+i was in thailand trying to buy candies and my card got declined,card_declined
+why was my card got declined when i am trying to pay for dinner when i am in vietnam,card_declined
+i could not buy food using my card when i was in vietnam,card_declined
+i was in thailand and i could not use my card to buy snacks,card_declined
+can you explain why i couldn't use my card at target,card_declined
+why was my card not working at target,card_declined
+my credit card was turned down at target and i'd like to know why,card_declined
+how come i got declined,card_declined
+why can't i use my credit card,card_declined
+why won't you let me pay with my credit card,card_declined
+why did i get rejected on my card,card_declined
+how come my credit card isn't working,card_declined
+why didn't my card work,card_declined
