@@ -1,0 +1,22 @@
+{
+  "gold": "results\\val_gold.csv",
+  "pred": "results\\tfidf_predictions.csv",
+  "commit": "",
+  "n": 2197,
+  "auto": 1780,
+  "mis": 34,
+  "fraud": 153,
+  "fraud_missed": 2,
+  "oos": 200,
+  "oos_auto": 12,
+  "humans": 417,
+  "cost": 4717.34,
+  "terms": {
+    "Fraud messages auto-routed to a wrong queue": true,
+    "Out-of-scope messages auto-routed": true,
+    "Misroutes among auto-routed messages": true,
+    "Messages auto-routed": true,
+    "Cost per 1,000 messages": true
+  },
+  "all_terms_pass": true
+}
