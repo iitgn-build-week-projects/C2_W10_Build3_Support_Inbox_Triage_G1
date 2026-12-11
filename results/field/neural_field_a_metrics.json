@@ -1,0 +1,72 @@
+{
+    "sample": "field_a",
+    "messages": 360,
+    "accuracy": 0.7583333333333333,
+    "macro_precision": 0.43865800865800864,
+    "macro_recall": 0.40694444444444444,
+    "macro_f1": 0.42060674832413963,
+    "automation_rate": 0.8555555555555555,
+    "classification_report": {
+        "ACCOUNT": {
+            "precision": 0.3076923076923077,
+            "recall": 0.26666666666666666,
+            "f1-score": 0.2857142857142857,
+            "support": 30.0
+        },
+        "CARDS": {
+            "precision": 0.9454545454545454,
+            "recall": 0.8666666666666667,
+            "f1-score": 0.9043478260869565,
+            "support": 180.0
+        },
+        "CASH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "CHARGES": {
+            "precision": 0.6571428571428571,
+            "recall": 0.7666666666666667,
+            "f1-score": 0.7076923076923077,
+            "support": 30.0
+        },
+        "FRAUD": {
+            "precision": 0.9066666666666666,
+            "recall": 0.7555555555555555,
+            "f1-score": 0.8242424242424242,
+            "support": 90.0
+        },
+        "OUT_OF_SCOPE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "TOPUPS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "TRANSFERS": {
+            "precision": 0.6923076923076923,
+            "recall": 0.6,
+            "f1-score": 0.6428571428571429,
+            "support": 30.0
+        },
+        "accuracy": 0.7583333333333333,
+        "macro avg": {
+            "precision": 0.43865800865800864,
+            "recall": 0.40694444444444444,
+            "f1-score": 0.42060674832413963,
+            "support": 360.0
+        },
+        "weighted avg": {
+            "precision": 0.8374891774891776,
+            "recall": 0.7583333333333333,
+            "f1-score": 0.7945898304593958,
+            "support": 360.0
+        }
+    }
+}
