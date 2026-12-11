@@ -1,0 +1,3 @@
+Model,Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1 (%),Auto-routed (%),Misroutes,Fraud wrong queue,OOS auto-routed,Human handoffs,Cost / 1000 (Rs),Terms passed,Overall acceptance
+Keyword Router,54.53,69.63,52.88,56.53,71.28,368,49,4,631,54752.84,2,FAIL
+TF-IDF + Logistic Regression,79.47,85.93,74.39,79.65,81.02,34,2,12,417,4717.34,5,PASS

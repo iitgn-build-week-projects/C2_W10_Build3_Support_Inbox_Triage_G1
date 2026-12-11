@@ -1,0 +1,31 @@
+id,text,label_1,label_2,queue
+B01,can you help me move $250 from my checking account into savings,TRANSFERS,TRANSFERS,TRANSFERS
+B02,i sent a bank transfer to my landlord yesterday and it is still pending,TRANSFERS,TRANSFERS,TRANSFERS
+B03,what is the maximum amount i can transfer between accounts in one day,TRANSFERS,TRANSFERS,TRANSFERS
+B04,"i accidentally sent money to the wrong account number, how do i cancel it",TRANSFERS,TRANSFERS,TRANSFERS
+B05,my debit card was declined at the grocery store even though i have enough balance,CARDS,CARDS,CARDS
+B06,how long does it take for my replacement credit card to arrive in the mail,CARDS,CARDS,CARDS
+B07,my card got cracked in half and the chip won't scan anymore,CARDS,CARDS,CARDS
+B08,how do i change the pin number on my new debit card,CARDS,CARDS,CARDS
+B09,when does my visa card ending in 4821 expire,CARDS,CARDS,CARDS
+B10,i lost my bank card on the bus and need it blocked right away,FRAUD,FRAUD,FRAUD
+B11,someone made an unauthorized purchase on my credit card at an online store,FRAUD,FRAUD,FRAUD
+B12,"please freeze my checking account immediately, i think my login was compromised",FRAUD,FRAUD,FRAUD
+B13,there is a charge from a restaurant in another city that i never visited,FRAUD,CHARGES,FRAUD
+B14,can you temporarily lock my debit card until i check if i left it at work,FRAUD,CARDS,FRAUD
+B15,why is my bank account locked and how do i unlock it,ACCOUNT,ACCOUNT,ACCOUNT
+B16,my savings account has a hold on it and i can't access my funds,ACCOUNT,ACCOUNT,ACCOUNT
+B17,did my account get frozen because of too many failed login attempts,ACCOUNT,FRAUD,ACCOUNT
+B18,how do i update my mailing address and phone number on my checking account,ACCOUNT,ACCOUNT,ACCOUNT
+B19,my card payment at the coffee shop was charged twice on my statement,CHARGES,CHARGES,CHARGES
+B20,will i be charged international transaction fees if i use my card in japan,CHARGES,CHARGES,CHARGES
+B21,why was a monthly maintenance fee deducted from my checking account,CHARGES,CHARGES,CHARGES
+B22,why did i get charged an extra fee on my international wire transfer,CHARGES,TRANSFERS,CHARGES
+B23,my atm withdrawal failed but the money was still taken out of my account,CASH,CASH,CASH
+B24,the atm machine swallowed my cash deposit without crediting my balance,CASH,CASH,CASH
+B25,what is the daily cash withdrawal limit at an out-of-network atm,CASH,CASH,CASH
+B26,my debit card didn't work at the atm when i tried to take out cash,CASH,CARDS,CASH
+B27,can you recommend a good restaurant for dinner tonight,OUT_OF_SCOPE,OUT_OF_SCOPE,OUT_OF_SCOPE
+B28,what is the weather forecast for this weekend,OUT_OF_SCOPE,OUT_OF_SCOPE,OUT_OF_SCOPE
+B29,who won the football match yesterday evening,OUT_OF_SCOPE,OUT_OF_SCOPE,OUT_OF_SCOPE
+B30,help me write a short birthday message for my friend,OUT_OF_SCOPE,OUT_OF_SCOPE,OUT_OF_SCOPE
