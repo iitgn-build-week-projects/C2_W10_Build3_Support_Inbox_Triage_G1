@@ -1,0 +1,28 @@
+{
+    "model": "Keyword Router",
+    "experiment": "Baseline",
+    "evaluation_date": "2026-12-11",
+    "dataset": {
+        "validation_samples": 2197,
+        "gold_file": "results\\val_gold.csv",
+        "prediction_file": "results\\keyword_predictions.csv"
+    },
+    "performance": {
+        "auto_routed": 1566,
+        "misroutes": 368,
+        "fraud_messages": 153,
+        "fraud_missed": 49,
+        "out_of_scope": 200,
+        "out_of_scope_auto_routed": 4,
+        "human_review": 631,
+        "total_cost": 54752.84
+    },
+    "acceptance_checks": {
+        "Fraud messages auto-routed to a wrong queue": false,
+        "Out-of-scope messages auto-routed": true,
+        "Misroutes among auto-routed messages": false,
+        "Messages auto-routed": true,
+        "Cost per 1,000 messages": false
+    },
+    "all_terms_pass": false
+}
