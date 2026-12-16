@@ -1,4 +1,4 @@
-# <Product name>: support inbox triage for an Indian digital bank
+# TriageFlow: support inbox triage for an Indian digital bank
 
 <One paragraph, three sentences at most. Who uses this, what it decides for every message, and what it saves the bank, in the client's money. Write it last, when you have the numbers.>
 
@@ -59,10 +59,10 @@ python client/build_data.py       # downloads and checks the data; builds the fr
 
 | Member | GitHub | Role | Main video chapter |
 |---|---|---|---|
-| | | Data and Evaluation Owner | |
-| | | Baseline and Operating-Point Owner | |
-| | | Neural Model Owner | |
-| | | Product and Field Owner | |
+| Gaurang Khandelwal | [@gaurangkhandelwal-dotcom](https://github.com/gaurangkhandelwal-dotcom) | Data and Evaluation Owner | To be added |
+| Gurūnāth Hirvē | [@GuruTheGreat](https://github.com/GuruTheGreat) | Baseline and Operating-Point Owner | To be added |
+| Diksha Uniyal | [@Diksha-Binary-Ninja](https://github.com/Diksha-Binary-Ninja) | Neural Model Owner | To be added |
+| Shared across all three members | — | Product and Field Owner responsibilities | To be added |
 
 Who did what, with pull request numbers: `docs/CONTRIBUTIONS.md`.
 
